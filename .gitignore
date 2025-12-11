@@ -1,0 +1,9 @@
+venv/
+.venv/
+node_modules/
+models/
+outputs/
+*.h5
+*.joblib
+*.pkl
+__pycache__/
